@@ -1,0 +1,117 @@
+---
+title: "Self-Directed Learning Spanning Contexts"
+subtitle: ""
+author: "Bret Staudt Willet and the RECAST Research Team | Florida State University"
+date: "September 22, 2025"
+output:
+  xaringan::moon_reader:
+    lib_dir: libs
+    seal: true
+    css: [default, 'custom.css', 'custom-fonts.css']
+    nature:
+      titleSlideClass: [left, bottom]
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+---
+
+```{r setup, include=FALSE}
+usethis::use_git_ignore(c("*.csv", "*.rds"))
+options(htmltools.dir.version = FALSE)
+
+library(knitr)
+library(tidyverse)
+library(xaringan)
+library(fontawesome)
+```
+
+
+
+class: inverse, center, top
+
+# `r fa("fas fa-images", fill = "#fff")` **Slides** 
+
+[bretsw.com/issdl-fsu](https://bretsw.com/issdl-fsu/)
+
+```{r, out.width = "480px", echo = FALSE, fig.align = "center"}
+include_graphics("img/fsu-issdl-webinar-sept2025.png")
+```
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-users", fill = "#fff")` Introductions
+
+**Bret Staudt Willet | Vania Aguilar | Sudeshna Aich <br> Anika Costa | Nina Davis | Zhongyu Wang** <br><br> Florida State University
+
+```{r, out.width = "720px", echo = FALSE, fig.align = "center"}
+include_graphics("img/fsu-introductions.png")
+```
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-house-user", fill = "#fff")` Contexts
+
+```{r, out.width = "720px", echo = FALSE, fig.align = "center"}
+include_graphics("img/sdl-context.png")
+```
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-cubes", fill = "#fff")` Models
+
+```{r, out.width = "720px", echo = FALSE, fig.align = "center"}
+include_graphics("img/sdl-model.png")
+```
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-arrow-up-right-from-square", fill = "#fff")` Insights
+
+```{r, out.width = "720px", echo = FALSE, fig.align = "center"}
+include_graphics("img/sdl-insight.png")
+```
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-question", fill = "#fff")` Questions
+
+```{r, out.width = "480px", echo = FALSE, fig.align = "center"}
+include_graphics("img/sdl-discussion.png")
+```
+
+<hr>
+
+**Bret Staudt Willet | Vania Aguilar | Sudeshna Aich <br> Anika Costa | Nina Davis | Zhongyu Wang** <br><br> Florida State University
+
+`r fa("envelope", fill = "#fff")` [bret.staudtwillet@fsu.edu](mailto:bret.staudtwillet@fsu.edu) | `r fa("globe", fill = "#fff")` [bretsw.com](https://bretsw.com/) | `r fa("fas fa-dice-d20", fill = "#fff")` [RECAST team](https://recast.team/)
+
