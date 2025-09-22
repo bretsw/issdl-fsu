@@ -45,6 +45,45 @@ include_graphics("img/fsu-issdl-webinar-sept2025.png")
 
 class: inverse, center, top
 
+# `r fa("fas fa-bullhorn", fill = "#fff")` Announcement: Conference
+
+```{r, out.width = "180px", echo = FALSE, fig.align = "center"}
+include_graphics("img/issdl-logo.png")
+```
+
+39th International Self-Directed Learning Symposium
+
+**February 16-20, 2026** in Cocoa Beach, Florida
+
+**https://www.sdlglobal.com/call-for-proposals**
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-bullhorn", fill = "#fff")` Announcement: Webinar
+
+```{r, out.width = "180px", echo = FALSE, fig.align = "center"}
+include_graphics("img/issdl-logo.png")
+```
+
+*International Society for Self-Directed Learning (ISSDL) Webinar*
+
+**Building a Learning Society** | Mitchell Stevens, Ph.D. (Stanford University)
+
+**November 6, 2025** (11:00am-12:00pm ET)
+
+
+
+
+
+---
+class: inverse, center, top
+
 # `r fa("fas fa-users", fill = "#fff")` Introductions
 
 **Bret Staudt Willet | Vania Aguilar | Sudeshna Aich <br> Anika Costa | Nina Davis | Zhongyu Wang** <br><br> Florida State University
@@ -115,3 +154,59 @@ include_graphics("img/sdl-discussion.png")
 
 `r fa("envelope", fill = "#fff")` [bret.staudtwillet@fsu.edu](mailto:bret.staudtwillet@fsu.edu) | `r fa("globe", fill = "#fff")` [bretsw.com](https://bretsw.com/) | `r fa("fas fa-dice-d20", fill = "#fff")` [RECAST team](https://recast.team/)
 
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-bullhorn", fill = "#fff")` Announcement: Webinar
+
+```{r, out.width = "180px", echo = FALSE, fig.align = "center"}
+include_graphics("img/issdl-logo.png")
+```
+
+*International Society for Self-Directed Learning (ISSDL) Webinar*
+
+**Building a Learning Society** | Mitchell Stevens, Ph.D. (Stanford University)
+
+**November 6, 2025** (11:00am-12:00pm ET)
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-bullhorn", fill = "#fff")` Announcement: Conference
+
+```{r, out.width = "180px", echo = FALSE, fig.align = "center"}
+include_graphics("img/issdl-logo.png")
+```
+
+39th International Self-Directed Learning Symposium
+
+**February 16-20, 2026** in Cocoa Beach, Florida
+
+**https://www.sdlglobal.com/call-for-proposals**
+
+
+
+
+
+---
+
+class: inverse, center, top
+
+# `r fa("fas fa-images", fill = "#fff")` **Slides** 
+
+[bretsw.com/issdl-fsu](https://bretsw.com/issdl-fsu/)
+
+```{r, out.width = "480px", echo = FALSE, fig.align = "center"}
+include_graphics("img/fsu-issdl-webinar-sept2025.png")
+```
